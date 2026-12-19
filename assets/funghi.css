@@ -1,0 +1,91 @@
+/* Funghi. Tavola botanica, confronti a coppie e schede per le prove. */
+.funghi{
+    --m-ink:#342b21;
+    --m-paper:#f6f0e2;
+    --m-line:#d8d6cf;
+    --m-space:clamp(42px,5.3vw,82px);
+    --m-pad:clamp(22px,4vw,62px);
+    margin-bottom:var(--m-space);
+    overflow-wrap:anywhere;
+}
+.funghi :is(h1,h2,h3){text-wrap:balance;color:inherit}
+.funghi h1{font-size:clamp(46px,5.3vw,86px);letter-spacing:-.05em;line-height:1;margin:20px 0}
+.funghi h2{font-size:clamp(31px,3.35vw,52px);line-height:1.08}
+.funghi h3{font-size:clamp(25px,2.1vw,34px);line-height:1.1}
+.funghi .funghi-k{display:flex;align-items:center;gap:12px;color:#664527;text-transform:uppercase;font-weight:780;line-height:1.4;font-size:12px;letter-spacing:.09em}
+.funghi-k::before{content:"";width:28px;height:3px;background:currentColor;flex-shrink:0}
+.funghi-top{background:var(--m-paper);color:var(--m-ink);padding:clamp(18px,2.3vw,36px) 2% clamp(18px,2.3vw,36px) var(--m-pad);display:grid;grid-template-columns:52% 48%;align-items:center;border:1px solid #e8dfcb;border-radius:13px;overflow:hidden}
+.funghi-top>div{padding-block:clamp(14px,2.2vw,34px)}
+.funghi-top h1+p,.funghi-trial h2+p{max-width:51ch;font-size:clamp(16px,1.35vw,20px)}
+.funghi-top .funghi-art{display:block;width:100%;height:auto;fill:none;stroke:none;pointer-events:none;aspect-ratio:620/440}
+.funghi-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:27px}
+.funghi .btn{max-width:100%;white-space:normal}
+.funghi-section{margin-top:var(--m-space);scroll-margin-top:145px}
+.funghi-heading{display:flex;justify-content:space-between;align-items:center;gap:10px 24px;flex-wrap:wrap}
+.funghi-link{display:inline-flex;align-items:center;min-height:44px;gap:10px;font-weight:700;font-size:15px;line-height:1.4}
+.funghi-link svg,.funghi-models svg,.funghi summary svg{flex-shrink:0}
+.funghi-link:hover,.funghi-project:hover .funghi-link,.funghi-models a:hover span,.funghi summary:hover{text-decoration:underline;text-underline-offset:4px}
+.funghi-systems,.funghi-projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,1.8vw,26px);margin-top:27px}
+.funghi-systems{align-items:start}
+.funghi-system{background:white;border:1px solid var(--m-line);border-radius:12px;overflow:hidden}
+.funghi .funghi-pic{position:relative}
+.funghi .funghi-pic img{width:100%;height:clamp(180px,18vw,282px);object-fit:cover;object-position:50% 46%}
+.funghi-pic>span{position:absolute;left:clamp(18px,2.2vw,34px);bottom:18px;background:#1a2222;color:#fff;letter-spacing:.04em;font-size:14px;font-weight:740;padding:6px 12px;border-radius:4px}
+.funghi-copy{padding:clamp(20px,2.2vw,34px)}
+.funghi-copy h3+p,.funghi-project h3+p,.funghi details p{margin-top:12px;color:#404844;line-height:1.6}
+.funghi-models{margin-top:15px;min-height:92px;display:grid;align-content:start}
+.funghi-models a{display:flex;align-items:center;min-height:46px;padding:5px 0;gap:12px;line-height:1.35;font-size:15px;font-weight:550}
+.funghi-models b{border-radius:4px;display:inline-flex;align-items:center;justify-content:center;min-width:52px;padding:6px 8px;font-size:13px;background:var(--m-paper);color:var(--m-ink)}
+.funghi-models a:hover b{background:#e8dcc5}
+.funghi-models svg{width:17px}
+.funghi details{border-top:1px solid var(--m-line);margin-top:14px;padding-top:12px}
+.funghi summary{display:flex;align-items:center;justify-content:space-between;gap:14px;cursor:pointer;min-height:46px;font-weight:680;list-style:none;color:var(--m-ink)}
+.funghi summary::-webkit-details-marker{display:none}
+.funghi summary svg{width:25px;height:25px}
+.funghi details[open] summary svg{transform:rotate(180deg)}
+.funghi details .btn{margin-top:20px}
+.funghi-project{display:grid;grid-template-columns:39% 1fr;gap:clamp(16px,1.6vw,24px);background:#fff;border-radius:12px;border:1px solid var(--m-line);align-items:center;padding:clamp(16px,2vw,30px)}
+.funghi-project:hover{border-color:#847456}
+.funghi-project h3{font-size:clamp(22px,1.95vw,30px);margin-top:14px}
+.funghi-project img{width:100%;aspect-ratio:1;object-fit:contain}
+.funghi-project .funghi-k{font-size:11px}
+.funghi-project .funghi-link{margin-top:10px}
+.funghi-trial{margin-top:var(--m-space);background:#222927;color:#fff;border-radius:13px;padding:var(--m-pad);display:flex;align-items:center;justify-content:space-between;gap:24px}
+.funghi-trial h2+p{margin-top:18px;max-width:63ch}
+.funghi-trial .funghi-actions{flex-direction:column;align-items:flex-start;margin:0;gap:12px;flex-shrink:0}
+.funghi-trial .funghi-link{color:#fff}
+.funghi-truffle{background:var(--m-paper);color:var(--m-ink);padding:clamp(22px,3vw,46px);margin-top:24px;display:grid;grid-template-columns:58% minmax(0,1fr);align-items:center;gap:4%;border:1px solid #e8dfcb;border-radius:12px}
+.funghi-truffle h2{font-size:clamp(27px,2.4vw,36px)}
+.funghi-truffle h2+p{margin-top:15px;max-width:64ch}
+.funghi-truffle .funghi-actions{margin:12px 0 18px;gap:4px 26px}
+.funghi-truffle img{display:block;width:100%;aspect-ratio:1.55;object-fit:cover;mix-blend-mode:multiply}
+@media(min-width:761px) and (max-width:1040px){
+    .funghi-top{grid-template-columns:56% 44%}
+    .funghi-project{grid-template-columns:1fr;align-content:start}
+    .funghi-project img{height:180px}
+}
+@media(max-width:760px){
+    .funghi-truffle{grid-template-columns:1fr;gap:14px}
+    .funghi-top{padding:28px var(--m-pad) 16px;grid-template-columns:1fr}
+    .funghi-top>div{padding:0}
+    .funghi-top .funghi-art{max-width:390px;margin:12px auto 0}
+    .funghi .funghi-actions{gap:9px}
+    .funghi-actions .btn{font-size:15px}
+    .funghi-section{scroll-margin-top:90px}
+    .funghi-systems,.funghi-projects{grid-template-columns:1fr;margin-top:20px}
+    .funghi-models{min-height:0}
+    .funghi-trial{display:block}
+    .funghi-trial .funghi-actions{margin-top:20px;align-items:center;flex-direction:row;gap:10px 20px}
+    .funghi .funghi-pic img{height:clamp(170px,46vw,256px)}
+}
+@media(max-width:520px){
+    .funghi h1{font-size:clamp(35px,10.3vw,51px)}
+    .funghi-top .funghi-actions{margin-top:22px}
+    .funghi-top .btn{width:100%;justify-content:space-between}
+    .funghi-project{grid-template-columns:1fr;gap:8px;padding:20px}
+    .funghi-project img{height:162px}
+    .funghi-models a{gap:8px;font-size:14px}
+}
+@media(max-width:355px){
+    .funghi .btn{padding-inline:13px}
+}

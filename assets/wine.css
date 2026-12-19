@@ -1,0 +1,338 @@
+/* Enologia. Il percorso e il confronto VS restano utilizzabili da file locale. */
+.wine {
+  --w-ink:#261e23;
+  --w-accent:#742844;
+  --w-line:#d7d4d4;
+  --w-lime:#a7e65b;
+  --w-space:clamp(44px,5.3vw,82px);
+  --w-inset:clamp(24px,4.2vw,66px);
+  color:var(--w-ink);
+  padding-block-end:var(--w-space);
+  overflow-wrap:anywhere;
+}
+.wine section[id] {scroll-margin-top:145px}
+.wine a:focus-visible, .wine .wine-options input:focus-visible+label {
+  outline:3px solid #18835a;
+  outline-offset:3px;
+  position:relative;
+  z-index:2;
+}
+.wine .wine-top a:focus-visible, .wine .wine-close a:focus-visible{
+  outline:3px solid #fff;
+  outline-offset:-4px;
+  box-shadow:inset 0 0 0 5px #191e21;
+}
+.wine .wine-eyebrow {
+  display:flex;
+  align-items:center;
+  gap:12px;
+  color:var(--w-accent);
+  font-size:12px;
+  font-weight:750;
+  line-height:1.35;
+  letter-spacing:.11em;
+  text-transform:uppercase;
+  margin:0 0 17px;
+}
+.wine .wine-eyebrow span {display:flex;align-items:center;gap:12px}
+.wine .wine-eyebrow span::after, .wine .wine-lead .wine-eyebrow::before {
+  content:"";
+  display:block;
+  width:36px;
+  height:2px;
+  background:currentColor;
+}
+.wine h2 {font-size:clamp(37px,3.8vw,60px);text-wrap:balance;line-height:1.055}
+.wine h3 {font-size:clamp(25px,2.4vw,36px);line-height:1.08;text-wrap:balance}
+.wine .wine-copy {max-width:60ch;margin:18px 0 0;color:#504a4d;font-size:clamp(16px,1.3vw,19px)}
+.wine .wine-top {
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  color:white;
+  background:linear-gradient(115deg,#231920,#421c2a 64%,#201d1e);
+  border-radius:12px;
+  box-shadow:0 12px 26px -18px #24161c70;
+}
+.wine .wine-grapes {
+  position:absolute;
+  z-index:-1;
+  inset:0 0 0 auto;
+  width:62%;
+  mask-image:linear-gradient(90deg,transparent 0%,black 42%);
+}
+.wine .wine-grapes img {
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:50% 56%;
+  filter:saturate(1.09) brightness(1.13);
+}
+.wine .wine-lead {padding:var(--w-inset);width:59%;position:relative}
+.wine .wine-lead .wine-eyebrow {color:var(--w-lime);margin:0 0 19px}
+.wine h1 {font-size:clamp(52px,6.1vw,94px);line-height:.98;color:white;text-wrap:balance}
+.wine h1 em {
+  display:block;
+  margin-block-start:.04em;
+  color:#f6e8d1;
+  letter-spacing:-.05em;
+  line-height:1.01;
+  font-family:Georgia,"Times New Roman",serif;
+  font-style:italic;
+  font-weight:400;
+}
+.wine .wine-intro {
+  color:#f2eced;
+  font-size:clamp(17px,1.42vw,21px);
+  line-height:1.45;
+  max-width:min(42ch,93%);
+  margin:22px 0 26px;
+  text-wrap:pretty;
+}
+.wine .wine-jumps {
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  border-top:1px solid #ffffff3b;
+  background:#191e21ed;
+  color:white;
+}
+.wine .wine-jumps a {
+  display:flex;
+  align-items:center;
+  gap:clamp(9px,1vw,15px);
+  min-height:72px;
+  padding:13px clamp(16px,2vw,32px);
+  font-size:clamp(15px,1.3vw,20px);
+  font-weight:650;
+  letter-spacing:-.022em;
+  line-height:1.15;
+  border-inline-end:1px solid #ffffff30;
+}
+.wine .wine-jumps a:last-child {border-inline-end:0}
+.wine .wine-jumps a:hover {background:#ffffff10}
+.wine .wine-jumps span {font-weight:550;font-size:12px;color:var(--w-lime);letter-spacing:.02em}
+.wine .wine-jumps svg {flex:none;margin-inline-start:auto;transform:rotate(90deg);width:17px}
+.wine .wine-pair {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  align-items:center;
+  gap:clamp(32px,5.8vw,92px);
+  padding:var(--w-space) var(--w-inset);
+}
+.wine .wine-receive {
+  grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);
+  border-bottom:1px solid var(--w-line);
+}
+.wine .wine-machines {margin-top:26px;border-top:1px solid var(--w-line)}
+.wine .wine-machine {
+  border-bottom:1px solid var(--w-line);
+  display:flex;
+  align-items:center;
+  gap:18px;
+  padding:13px 0;
+  color:#211c1e;
+  font-size:clamp(16px,1.28vw,19px);
+  font-weight:600;
+  line-height:1.3;
+  letter-spacing:-.015em;
+  text-wrap:pretty;
+}
+.wine .wine-machine img {width:64px;height:64px;flex:none;border-radius:6px;object-fit:cover}
+.wine .wine-machine b {display:block;color:var(--w-accent);margin-bottom:4px;font-size:13px;letter-spacing:.055em}
+.wine .wine-machine svg {margin-left:auto;flex:none;color:var(--w-accent)}
+.wine .wine-machine:hover {color:var(--w-accent)}
+.wine .wine-machine:hover span, .wine .wine-more:hover {text-decoration:underline;text-underline-offset:.2em}
+.wine .wine-inline .wine-machine {padding-block:17px}
+.wine .wine-inline .wine-machine span {display:grid;grid-template-columns:50px 1fr;align-items:baseline;gap:10px}
+.wine .wine-inline .wine-machine b {margin:0}
+
+/* Radio nativi per selezionare la taglia e aggiornare sia la tabella sia la richiesta. */
+.wine .wine-compare {
+  background:white;
+  border-radius:12px;
+  border:1px solid #e0dcdd;
+  padding:clamp(22px,2.7vw,42px);
+  box-shadow:0 8px 26px -20px #47273466;
+}
+.wine .wine-compare fieldset, .wine .wine-compare legend {
+  margin:0;
+  padding:0;
+  border:0;
+  min-width:0;
+  width:100%;
+}
+.wine .wine-compare legend {font-size:14px;color:#625b5d;padding:19px 0 10px}
+.wine .wine-options {
+  position:relative;
+  display:grid;
+  grid-template-columns:repeat(5,minmax(0,1fr));
+  gap:6px;
+}
+.wine .wine-options input[type="radio"] {
+  position:absolute;
+  inset:0 auto auto 0;
+  width:1px;
+  height:1px;
+  opacity:0;
+  margin:0;
+  padding:0;
+}
+.wine .wine-options label {
+  display:grid;
+  place-items:center;
+  min-height:44px;
+  margin:0;
+  padding:0;
+  background:#f6f3f4;
+  border:1px solid transparent;
+  border-radius:6px;
+  cursor:pointer;
+  font-size:15px;
+  line-height:1;
+  font-weight:650;
+  color:#392c31;
+}
+.wine .wine-options label:hover {border-color:var(--w-accent)}
+.wine .wine-options input:checked+label {background:var(--w-accent);color:white}
+.wine .wine-results {grid-column:1/-1;margin-top:12px}
+.wine .wine-panel {display:none}
+.wine #wine-vs-0:checked~.wine-results .wine-panel-0,
+.wine #wine-vs-1:checked~.wine-results .wine-panel-1,
+.wine #wine-vs-2:checked~.wine-results .wine-panel-2,
+.wine #wine-vs-3:checked~.wine-results .wine-panel-3,
+.wine #wine-vs-4:checked~.wine-results .wine-panel-4 {display:block}
+.wine .wine-panel table {width:100%;margin:0;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums}
+.wine .wine-panel th, .wine .wine-panel td {line-height:1.25;padding:10px 0;text-align:end;border-bottom:1px solid #e7e4e6}
+.wine .wine-panel thead th {color:var(--w-accent);font-weight:750}
+.wine .wine-panel tbody th {text-align:start;font-weight:450;color:#554d4f}
+.wine .wine-panel td {font-weight:600}
+.wine .wine-panel th:not(:first-child), .wine .wine-panel td:not(:first-child) {padding-inline-start:8px;white-space:nowrap}
+.wine .wine-actions {display:flex;flex-wrap:wrap;align-items:center;gap:10px 22px;margin-top:24px}
+.wine .wine-more {display:inline-flex;align-items:center;gap:8px;min-height:44px;color:var(--w-accent);font-weight:650;font-size:15px}
+.wine .wine-more svg {width:17px;flex:none}
+
+.wine .wine-vineyard {
+  display:block;
+  position:relative;
+  border-radius:12px;
+  overflow:hidden;
+}
+.wine .wine-vineyard img {width:100%;aspect-ratio:1.08;object-fit:cover}
+.wine .wine-vineyard span {
+  position:absolute;
+  inset:auto auto 18px 18px;
+  display:inline-flex;
+  align-items:center;
+  gap:24px;
+  background:#191e21ef;
+  padding:12px 18px;
+  border-radius:40px;
+  font-weight:700;
+  letter-spacing:.04em;
+  color:white;
+}
+.wine .wine-vineyard span svg {color:var(--w-lime)}
+.wine .wine-vineyard:hover span {background:var(--w-accent)}
+.wine .wine-stems {
+  background:#eee9e7;
+  padding:var(--w-inset);
+  border-radius:12px;
+}
+.wine .wine-outlets {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:0 clamp(32px,5.8vw,92px);
+  margin-top:28px;
+}
+.wine .wine-outlets .wine-machine {border-top:1px solid #d5cccb;border-bottom:none;padding:17px 0}
+.wine .wine-crates {grid-template-columns:minmax(0,1.14fr) minmax(0,.86fr)}
+.wine .wine-drawing {display:block}
+.wine .wine-drawing img {width:100%;aspect-ratio:1.37;object-fit:cover;mix-blend-mode:multiply}
+.wine .wine-close {
+  padding:var(--w-inset);
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:26px 42px;
+  border-radius:12px;
+  background:linear-gradient(110deg,#261b21,#461928);
+  color:white;
+}
+.wine .wine-close h2 {font-size:clamp(29px,3vw,46px)}
+.wine .wine-close .wine-copy {color:#f3ebed;max-width:63ch}
+.wine .wine-close>div {flex:1 1 540px}
+.wine .btn {max-width:100%;white-space:normal;text-align:center;line-height:1.2}
+.wine .btn svg {flex:none}
+
+@media (max-width:1100px){
+  .wine {--w-inset:3.3vw}
+  .wine .wine-pair, .wine .wine-outlets {column-gap:4vw}
+  .wine .wine-lead {padding-block:48px}
+  .wine .wine-panel table {font-size:14px}
+  .wine .wine-jumps a {padding-inline:15px;font-size:15px}
+  .wine .wine-machine {gap:13px}
+}
+@media (max-width:900px){
+  .wine {--w-inset:clamp(24px,5vw,41px)}
+  .wine section[id] {scroll-margin-top:95px}
+  .wine .wine-grapes {width:56%}
+  .wine .wine-lead {width:68%}
+  .wine .wine-jumps {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .wine .wine-jumps a {min-height:55px;padding-inline:22px}
+  .wine .wine-jumps a:nth-child(-n+2) {border-bottom:1px solid #ffffff30}
+  .wine .wine-jumps a:nth-child(even) {border-inline-end:0}
+  .wine .wine-pair {grid-template-columns:minmax(0,1fr);gap:30px}
+  .wine .wine-compare {padding:30px}
+  .wine .wine-panel table {font-size:16px}
+  .wine .wine-vineyard {order:2}
+  .wine .wine-vineyard img {aspect-ratio:1.74;object-position:50% 54%}
+  .wine .wine-outlets {grid-template-columns:minmax(0,1fr)}
+  .wine .wine-drawing {max-width:440px;margin-inline:auto}
+}
+@media (max-width:650px){
+  .wine {--w-inset:21px;--w-space:40px}
+  .wine h1 {font-size:clamp(38px,11vw,57px)}
+  .wine h2 {font-size:clamp(31px,8.4vw,42px)}
+  .wine .wine-eyebrow {font-size:11px;margin-bottom:12px;gap:9px}
+  .wine .wine-lead {width:100%;padding-block:clamp(164px,45vw,212px) 25px}
+  .wine .wine-lead .wine-eyebrow {margin-bottom:13px}
+  .wine .wine-grapes {
+    width:100%;
+    height:clamp(230px,61vw,285px);
+    mask-image:linear-gradient(0deg,transparent 0%,black 43%);
+  }
+  .wine .wine-grapes img {object-position:50% 58%}
+  .wine .wine-intro {max-width:none;font-size:16px;margin:17px 0 20px;line-height:1.4}
+  .wine .wine-jumps a {gap:8px;padding:12px;min-height:57px;font-size:14px}
+  .wine .wine-jumps span {font-size:11px}
+  .wine .wine-jumps svg {width:14px}
+  .wine .wine-copy {font-size:16px;margin-top:14px}
+  .wine .wine-pair {padding-inline:0;gap:25px}
+  .wine .wine-pair>div:not(.wine-compare) {padding-inline:10px}
+  .wine .wine-compare {padding:21px 16px}
+  .wine .wine-panel table {font-size:clamp(12.5px,3.55vw,15px)}
+  .wine .wine-panel th:not(:first-child), .wine .wine-panel td:not(:first-child) {padding-inline-start:6px}
+  .wine .wine-options {gap:4px}
+  .wine .wine-options label {font-size:14px}
+  .wine .wine-actions {gap:6px;flex-direction:column;align-items:stretch}
+  .wine .wine-more, .wine .btn {justify-content:center;width:100%}
+  .wine .wine-vineyard img {aspect-ratio:1.35}
+  .wine .wine-vineyard span {inset:auto auto 12px 12px;padding:9px 15px;font-size:14px}
+  .wine .wine-machine img {width:54px;height:54px}
+  .wine .wine-machine {font-size:15px}
+  .wine .wine-stems, .wine .wine-close {padding-block:28px}
+  .wine .wine-outlets {margin-top:20px}
+  .wine .wine-outlets .wine-machine:last-child {padding-bottom:0}
+  .wine .wine-crates {gap:10px}
+}
+@media (max-width:369px){
+  .wine .wine-jumps a {font-size:13px;gap:6px;padding:10px}
+  .wine .wine-jumps span {display:none}
+  .wine .wine-options label {font-size:13px}
+  .wine .wine-compare {padding:18px 12px}
+}
+@media (forced-colors:active){
+  .wine .wine-options input:checked+label {border:3px solid Highlight}
+}
+

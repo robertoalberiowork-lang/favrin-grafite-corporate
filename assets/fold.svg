@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 200" preserveAspectRatio="none">
+<defs>
+ <linearGradient id="slate" x1="20%" y1="0%" x2="95%" y2="100%"><stop stop-color="#042b24"/><stop offset="1" stop-color="#243638"/></linearGradient>
+ <linearGradient id="paper" x1="65%" y1="0%" x2="36%" y2="100%"><stop stop-color="#072e27"/><stop offset=".58" stop-color="#0a4438"/><stop offset="1" stop-color="#237660"/></linearGradient>
+ <linearGradient id="inside" x1="68%" y1="16%" x2="4%" y2="90%"><stop stop-color="#062721"/><stop offset=".6" stop-color="#094035"/><stop offset="1" stop-color="#18604e"/></linearGradient>
+ <linearGradient id="edge" x1="78%" y1="0%" x2="19%" y2="100%"><stop stop-color="#30564e"/><stop offset=".6" stop-color="#1d4b40"/><stop offset="1" stop-color="#0b392f"/></linearGradient>
+ <linearGradient id="fine" x2="0" y2="1"><stop stop-color="#d5efbe" stop-opacity=".85"/><stop offset="1" stop-color="#8ab48e" stop-opacity=".24"/></linearGradient>
+ <linearGradient id="front"><stop stop-color="#08372e"/><stop offset=".64" stop-color="#063129"/><stop offset="1" stop-color="#052921"/></linearGradient>
+</defs>
+<path fill="url(#slate)" d="M0 0h680v200H0z"/>
+<path fill="url(#front)" d="M0 0h231l105 200H0z"/>
+<path fill="url(#inside)" d="m51 0 130 23 202 103-86 74h-98L107 41Z"/>
+<path fill="url(#paper)" d="M30 0h385L312 142Z"/>
+<path fill="#01251e" opacity=".8" d="M30 0l286 140-3 5Z"/>
+<path fill="url(#edge)" d="M420 0h244L456 200H272Z"/>
+<path fill="#08342a" opacity=".64" d="M401 0h66L313 200h-47Z"/>
+<path fill="none" stroke="url(#fine)" stroke-width=".92" d="M427 0 281 200m-11 0L416 0m22 0L292 200M449 0 303 200M460 0 314 200M471 0 325 200M482 0 336 200"/>
+<path fill="none" stroke="#90b5a2" stroke-opacity=".23" d="M664 0 456 200"/>
+</svg>
